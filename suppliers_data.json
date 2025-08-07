@@ -1,0 +1,74 @@
+[
+  {
+    "company":"ООО 'ТехИнж'",
+    "country":"Россия",
+    "website":"https:\/\/techinj.ru",
+    "email":"info@techinj.ru",
+    "brands":"Siemens, Wilo, Danfoss",
+    "products":"Редуктор Siemens 1LA7006-4AA10-Z; Насос Wilo IL-E 65\/140-4\/2; Частотник Danfoss FC 302"
+  },
+  {
+    "company":"ООО 'Индастри Групп'",
+    "country":"Россия",
+    "website":"https:\/\/indust-group.ru",
+    "email":"",
+    "brands":"более 5000 мировых",
+    "products":"Комплектующие и запасные части от ведущих производителей"
+  },
+  {
+    "company":"ООО 'МЦСП'",
+    "country":"Россия",
+    "website":"https:\/\/snabgenie.pro",
+    "email":"",
+    "brands":"",
+    "products":"Поставка насосного оборудования, вентиляторов и комплектующих"
+  },
+  {
+    "company":"ПАО 'Ижнефтемаш'",
+    "country":"Россия",
+    "website":"https:\/\/ru.wikipedia.org\/wiki\/Ижнефтемаш",
+    "email":"",
+    "brands":"",
+    "products":"Штанговые насосы по API‑спецификации, буровое и нефтепромысловое оборудование"
+  },
+  {
+    "company":"Пермнефтемаш",
+    "country":"Россия",
+    "website":"https:\/\/www.oborudunion.ru\/company\/promyshlennoe-oborudovanie",
+    "email":"",
+    "brands":"",
+    "products":"Печи промышленные, станки, роботы, фильтровальное оборудование, запчасти"
+  },
+  {
+    "company":"Guangxi LiuGong Machinery Co., Ltd.",
+    "country":"Китай",
+    "website":"http:\/\/www.liugong.com\/en\/",
+    "email":"",
+    "brands":"LiuGong",
+    "products":"Погрузчики, бульдозеры, экскаваторы, портовая техника"
+  },
+  {
+    "company":"Sinosteel Corporation",
+    "country":"Китай",
+    "website":"http:\/\/sinosteel.com",
+    "email":"",
+    "brands":"Sinosteel",
+    "products":"Горное оборудование, оборудование для строительства и логистики"
+  },
+  {
+    "company":"Shenzhou Machinery (Liaoyang Shenzhou Machinery Equipment Co.)",
+    "country":"Китай",
+    "website":"",
+    "email":"",
+    "brands":"Shenzhou Machinery",
+    "products":"Центрифуги (сепараторы), фильтрация, сушки, упаковка"
+  },
+  {
+    "company":"Shantui Construction Machinery Co., Ltd.",
+    "country":"Китай",
+    "website":"https:\/\/www.shantui-global.com\/",
+    "email":"",
+    "brands":"Shantui",
+    "products":"Бульдозеры, экскаваторы, погрузчики, бетонное оборудование, запчасти"
+  }
+]
